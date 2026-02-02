@@ -1,0 +1,3 @@
+sub_genre:Slasher
+theme:Nature fighting back
+setting:A subway station at midnight
