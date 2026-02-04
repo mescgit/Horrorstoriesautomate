@@ -1,0 +1,13 @@
+{
+  "last_subgenre": "Psychological",
+  "recent_themes": [
+    "Ancient Rituals",
+    "Survival",
+    "The Unseen"
+  ],
+  "recent_settings": [
+    "Space Station",
+    "Abandoned Hospital",
+    "Desert Town"
+  ]
+}
