@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+utils/state.txt
+utils/test_state.txt
