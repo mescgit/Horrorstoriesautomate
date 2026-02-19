@@ -1,0 +1,1 @@
+{"last_seed": {"theme": "Curse", "sub_genre": "Psychological Horror", "setting": "Abandoned Asylum"}}
