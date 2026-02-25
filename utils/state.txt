@@ -1,0 +1,5 @@
+{
+  "theme": "Past Coming Back",
+  "sub_genre": "Folk Horror",
+  "setting": "High School"
+}
