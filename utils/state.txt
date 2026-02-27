@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Found Footage",
+    "theme": "Isolation",
+    "setting": "Old Lighthouse"
+}
