@@ -1,0 +1,5 @@
+{
+    "theme": "Isolation",
+    "sub_genre": "Occult Horror",
+    "setting": "Old Lighthouse"
+}
