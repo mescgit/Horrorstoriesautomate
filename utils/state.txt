@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Occult Horror",
+    "theme": "Past Coming Back",
+    "setting": "High School"
+}
