@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Gothic Horror",
+    "theme": "Ritual",
+    "setting": "Deep Forest"
+}
