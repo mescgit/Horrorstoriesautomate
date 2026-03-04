@@ -1,0 +1,5 @@
+{
+  "sub_genre": "Cosmic Horror",
+  "theme": "Nature's Revenge",
+  "setting": "Arctic Research Base"
+}
