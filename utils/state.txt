@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Found Footage",
+    "theme": "Past Coming Back",
+    "setting": "Old Lighthouse"
+}

@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Keep state.txt to maintain generator state
+!utils/state.txt
