@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Found Footage",
+    "theme": "Nature's Revenge",
+    "setting": "Abandoned Asylum"
+}
