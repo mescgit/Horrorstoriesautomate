@@ -1,0 +1,1 @@
+{"theme": "Ritual", "sub_genre": "Psychological Horror", "setting": "High School"}
