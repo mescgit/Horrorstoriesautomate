@@ -1,0 +1,5 @@
+{
+    "theme": "Curse",
+    "sub_genre": "Body Horror",
+    "setting": "Remote Cabin"
+}
