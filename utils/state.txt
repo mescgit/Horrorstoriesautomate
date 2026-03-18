@@ -1,0 +1,1 @@
+{"theme": "Curse", "sub_genre": "Gothic Horror", "setting": "Arctic Research Base"}
