@@ -1,0 +1,1 @@
+{"sub_genre": "Gothic Horror", "theme": "Ritual", "setting": "Suburban House"}
