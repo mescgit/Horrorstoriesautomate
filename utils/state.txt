@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Slasher",
+    "theme": "Isolation",
+    "setting": "Underground Bunker"
+}
