@@ -1,0 +1,1 @@
+{"sub_genre": "Psychological Horror", "theme": "Nature's Revenge", "setting": "Small Village"}
