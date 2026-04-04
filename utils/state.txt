@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Psychological Horror",
+    "theme": "Isolation",
+    "setting": "Underground Bunker"
+}
