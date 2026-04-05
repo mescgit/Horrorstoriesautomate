@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Psychological Horror",
+    "theme": "The Unknown",
+    "setting": "Space Station"
+}
