@@ -1,0 +1,5 @@
+{
+    "theme": "Isolation",
+    "setting": "Remote Cabin",
+    "sub_genre": "Slasher"
+}
