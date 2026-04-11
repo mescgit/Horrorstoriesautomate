@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Folk Horror",
+    "theme": "Nature's Revenge",
+    "setting": "Remote Cabin"
+}
