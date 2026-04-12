@@ -1,0 +1,5 @@
+{
+    "theme": "Ritual",
+    "setting": "Underground Bunker",
+    "sub_genre": "Slasher"
+}
