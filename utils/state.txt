@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Gothic Horror",
+    "theme": "Nature's Revenge",
+    "setting": "Arctic Research Base"
+}
