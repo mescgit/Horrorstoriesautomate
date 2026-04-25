@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Folk Horror",
+    "theme": "Ritual",
+    "setting": "Suburban House"
+}
