@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Body Horror",
+    "theme": "Doppelganger",
+    "setting": "Deep Forest"
+}
