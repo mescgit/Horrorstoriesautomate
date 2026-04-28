@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Slasher",
+    "theme": "Technological Horror",
+    "setting": "Deep Forest"
+}
