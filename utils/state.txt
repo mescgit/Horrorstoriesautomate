@@ -1,0 +1,5 @@
+{
+    "sub_genre": "Occult Horror",
+    "theme": "The Unknown",
+    "setting": "Old Lighthouse"
+}
