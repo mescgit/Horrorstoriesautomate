@@ -1,0 +1,5 @@
+{
+    "theme": "Transformation",
+    "sub_genre": "Folk Horror",
+    "setting": "Arctic Research Base"
+}
