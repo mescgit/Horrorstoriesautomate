@@ -1,0 +1,5 @@
+{
+    "theme": "Ritual",
+    "sub_genre": "Folk Horror",
+    "setting": "High School"
+}
