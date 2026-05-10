@@ -1,0 +1,5 @@
+{
+    "theme": "Madness",
+    "sub_genre": "Slasher",
+    "setting": "Arctic Research Base"
+}
