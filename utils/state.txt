@@ -1,0 +1,1 @@
+{"theme": "Isolation", "sub_genre": "Folk Horror", "setting": "Deep Forest"}
