@@ -1,0 +1,1 @@
+{"theme": "Ritual", "subgenre": "Folk Horror", "setting": "Underground Bunker"}
