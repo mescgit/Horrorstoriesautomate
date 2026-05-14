@@ -1,0 +1,1 @@
+{"theme": "Curse", "sub_genre": "Cosmic Horror", "setting": "Underground Bunker"}
