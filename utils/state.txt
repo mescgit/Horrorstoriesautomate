@@ -1,0 +1,5 @@
+{
+    "theme": "Ritual",
+    "sub_genre": "Occult Horror",
+    "setting": "Remote Cabin"
+}
