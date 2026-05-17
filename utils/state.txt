@@ -1,0 +1,5 @@
+{
+    "theme": "Curse",
+    "sub_genre": "Occult Horror",
+    "setting": "Underground Bunker"
+}
