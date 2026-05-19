@@ -1,0 +1,5 @@
+{
+    "last_theme": "Doppelganger",
+    "last_subgenre": "Slasher",
+    "last_setting": "Deep Forest"
+}
