@@ -1,0 +1,4 @@
+{
+    "sub_genre": "Folk Horror",
+    "setting": "Underground Bunker"
+}
