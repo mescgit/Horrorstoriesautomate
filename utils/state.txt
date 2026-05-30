@@ -1,0 +1,1 @@
+{"last_genre": "Psychological Horror", "last_setting": "Old Lighthouse"}
