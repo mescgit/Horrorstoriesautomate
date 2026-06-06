@@ -1,0 +1,4 @@
+{
+    "last_subgenre": "Gothic Horror",
+    "last_setting": "Deep Forest"
+}
