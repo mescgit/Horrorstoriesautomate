@@ -1,0 +1,7 @@
+{
+  "sub_genre_idx": 0,
+  "setting_idx": 0,
+  "last_run": "2026-06-09T17:50:26.694705",
+  "last_sub_genre": "Cosmic Horror",
+  "last_setting": "Abandoned Asylum"
+}
