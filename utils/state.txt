@@ -1,0 +1,4 @@
+{
+    "last_genre": "Gothic Horror",
+    "last_setting": "Suburban House"
+}
