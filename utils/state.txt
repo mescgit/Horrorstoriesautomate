@@ -1,0 +1,4 @@
+{
+    "last_genre": "Body Horror",
+    "last_setting": "Small Village"
+}
