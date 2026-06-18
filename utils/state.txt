@@ -1,0 +1,4 @@
+{
+    "last_genre": "Psychological Horror",
+    "last_setting": "Remote Cabin"
+}
