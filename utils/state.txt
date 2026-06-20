@@ -1,0 +1,8 @@
+{
+    "recent_genres": [
+        "Slasher"
+    ],
+    "recent_settings": [
+        "High School"
+    ]
+}
