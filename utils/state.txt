@@ -1,0 +1,4 @@
+{
+    "last_genre": "Occult Horror",
+    "last_setting": "Abandoned Asylum"
+}
